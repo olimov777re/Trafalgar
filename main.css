@@ -1,0 +1,622 @@
+/* mulish-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 300;
+  src: url('./fonts/mulish-v18-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* mulish-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/mulish-v18-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* mulish-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/mulish-v18-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a{
+   text-decoration: none;
+   display: block; 
+}
+ul ,ol{
+    list-style: none;
+}
+
+.container{
+    width: 1220px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* --------Header---------Style-----------Start------------point-------- */
+
+.site-header{
+    padding-top: 56px;
+    padding-bottom: 86px;
+}
+.header-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-list{
+    display: flex;
+    gap: 40px;
+}
+
+.header-link{
+    color: black;
+    opacity: 0.5;
+    font-size: 20px;
+    font-family: Mulish;
+font-weight: 700;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.header-link:hover{
+    opacity: 1;
+
+}
+/* ---------Hero----Style----Start------ */
+.hero-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.hero-conten{
+    width: 440px;
+}
+
+.hero-title{
+    font-style: 48px;
+    margin-bottom: 30px;
+    font-family: Mulish;
+font-weight: 700;
+font-size: 48px;
+line-height: 56px;
+letter-spacing: 0%;
+
+}
+
+.hero-info{
+    font-size: 21px;
+    margin-bottom: 40px;
+    opacity: 0.5;
+    font-family: Mulish;
+font-weight: 300;
+font-size: 21px;
+line-height: 32px;
+letter-spacing: 0%;
+margin-bottom: 131px;
+
+}
+.hero-info:hover{
+    opacity: 1;
+}
+
+.hero-link{
+    width: 197px;
+    background: #458FF6;
+    border-radius: 55px;
+    padding: 16px ;
+    font-size: 18px;
+    color: white;
+    text-align: center;
+    font-family: Mulish;
+font-weight: 700;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.hero-link:hover {
+    background-color: white;
+    color: #458FF6;
+    border:1px solid #458FF6;
+}
+.hero{
+    margin-bottom: 287px;
+}
+
+/* -----Section-----Our service----------Start */
+.service{
+    margin-bottom: 213px;
+}
+
+
+.service-title{
+    color: #000000;
+    font-style: 36px;
+    padding-left: 485px;
+    padding-right: 483px;
+    margin-bottom: 61px;
+    text-align: center;
+    font-family: Mulish;
+font-weight: 700;
+font-size: 36px;
+line-height: 56px;
+letter-spacing: 0%;
+
+}
+
+.service-info{
+    color: #7D7987; 
+    width: 952;
+    height: 60;
+    opacity: 1;
+    justify-content: center;
+    padding-left: 113px;
+    padding-right: 115px;
+    margin-bottom: 50px;
+   
+text-align: center;
+
+}
+
+.service-info3{
+    font-family: Mulish;
+font-weight: 300;
+font-size: 16px;
+
+line-height: 28px;
+letter-spacing: 0%;
+
+}
+
+
+
+
+.service-wrapper{
+    margin-bottom: 50px;
+}
+
+.service-list{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.service-item{
+    width: 380px;
+    height: 380px;
+    border-radius: 25px;
+    background-color: #dfd4d4;
+    padding-left: 38px;
+    margin: 0 10px 20px 0;
+}
+
+.service-img{
+    padding-top: 68px;
+    padding-right: 244px;
+    margin-bottom: 23px;
+    font-family: Mulish;
+font-weight: 700;
+font-size: 24px;
+
+line-height: 56px;
+letter-spacing: 0%;
+
+
+}
+.service-info2{
+    margin-bottom: 2px;
+    width: 168px;
+    height: 58px;
+    font-family: Mulish;
+font-weight: 700;
+font-size: 24px;
+line-height: 25px;
+letter-spacing: 0%;
+
+}
+
+.service-more{
+    border-radius: 55px;
+    border: 1.4px solid #458FF6;
+    width: 200px;
+    height: 56px;
+    padding: 17px;
+    text-align: center;
+    margin-left: 490px;
+    margin-right: 490px;
+    color:  #458FF6;
+    font-family: Mulish;
+font-weight: 700;
+font-size: 18px;
+
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+
+/* ---------------------Hero-3-------------Start----------------------------------- */
+.provides{
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.hero3-title{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 56px;
+}
+
+.hero3-info{
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    margin-top: 62px;
+    color: #7D7987;
+}
+.hero3-text{
+    margin-left: 122px;
+}
+
+.learn-link{
+    width: 202;
+    height: 56;
+    top: 2709px;
+    left: 950px;
+    opacity: 1;
+    border-radius: 55px;
+    border: 1.4px solid #458FF6;
+    font-family: Mulish;
+    font-weight: 700;
+    line-height: 100%;
+    margin-top: 40px;
+    padding: 16px 51px 17px 51px;
+    margin-right: 238px;
+}
+/* ------------APPS-------------------Download---------------- */
+
+.app-wrapper{
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    margin-top: 250px;
+}
+
+.app-title{
+    width: 440;
+height: 96;
+top: 3082px;
+left: 210px;
+opacity: 1;
+font-family: Mulish;
+font-weight: 700;
+font-size: 36px;
+line-height: 48px;
+letter-spacing: 0%;
+margin-bottom: 62px;
+
+}
+
+.app-info{
+    font-family: Mulish;
+font-weight: 300;
+font-size: 18px;
+line-height: 30px;
+letter-spacing: 0%;
+width: 440;
+height: 120;
+top: 3240px;
+left: 210px;
+opacity: 1;
+margin-bottom: 40px;
+color: #7D7987 ;
+
+
+}
+
+.app-link{
+    width: 110;
+height: 15;
+top: 3420px;
+left: 259px;
+opacity: 1;
+ border: 1.4px solid #458FF6;
+ border-radius: 55px;
+ padding: 20px;
+ margin-right: 372px;
+ font-family: Mulish;
+font-weight: 700;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+
+}
+
+.app-text{
+    margin-right: 75px;
+}
+
+/* ---------Ad-----------Start--------------point */
+
+.ad{
+    margin-top: 251px;
+    width: 1180;
+    height: 449;
+    top: 3737px;
+    left: 208px;
+    opacity: 1;
+    background: linear-gradient(208.18deg, #67C3F3 9.05%, #5A98F2 76.74%);
+    border: 1.4px solid #458FF6;
+    border-radius: 24px;
+    margin: 212px auto;
+}
+
+.ad-title{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 48px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 73px;
+}
+
+.ad-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 942.4027099609375;
+    height: 149;
+    top: 3964px;
+    left: 326.8px;
+    opacity: 1;
+
+}
+
+.picture{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 106px;
+    margin-right: 166px;
+    margin-bottom: 73px;
+    width: 372;
+    height: 149;
+    top: 3964px;
+    left: 326.8px;
+    opacity: 1;
+    margin-left: 118px;
+}
+.ed-text{
+    
+}
+
+.ad-information{
+    width: 403px;
+    height: 119;
+    top: 3978px;
+    left: 866px;
+    font-family: Mulish;
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    margin-left: 166px;
+}
+.ed-infor{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 4px; 
+
+}
+.ed-info{
+    font-family: Mulish;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.ed-information{
+    font-family: Mulish;
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    width: 403px;
+    height: 119;
+    top: 3978px;
+    left: 866px;
+    opacity: 1;
+    margin-right: 166px;
+    
+}
+
+/* ---------Artickle-----------Section-------------Start------ */
+
+.article{
+    margin-top: 251px;
+
+}
+
+.article-title{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.artickle-list{
+    display: flex;  
+    margin-top: 72px;
+    gap: 20px;
+    margin-bottom: 42px;
+
+}
+
+.article-item{
+    width: 380;
+    height: 516;
+    opacity: 1;
+    width: 380;
+    background: white;
+    border: 1.4px solid rgb(119, 156, 255);
+    border-radius: 20px;
+}
+
+.artickle{
+    width: 380;
+    height: 240;
+    opacity: 1;
+    border-radius: 20px;
+
+}
+
+.articletext{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    margin-top: 30px;
+    padding-left: 30px;
+    padding-right: 99px;
+}
+
+.arti-text{
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    margin-top: 10px;
+    padding-left: 30px;
+    padding-right: 99px;
+    
+}
+
+.arti-link{
+    font-family: Mulish;
+    font-weight: 600;
+    font-size: 17px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    margin-top: 18px;
+    padding-left: 30px;
+    margin-bottom: 42px;
+}
+
+.view{
+    display: block;
+    width: 200;
+    height: 56;
+    top: 5161px;
+    left: 700px;
+    opacity: 1;
+    border-radius: 55px;
+    border-width: 1.4px;
+    border: 1.4px solid #458FF6;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 16px;
+    text-align: center;
+    margin-bottom: 150px;
+    margin-right: 490px;
+    margin-left: 490px;
+}
+
+/* -------------Footer------start-----------point------- */
+
+.site-footer{
+    background: linear-gradient(183.41deg, #67C3F3 -8.57%, #5A98F2 82.96%);
+    padding-top: 116px;
+    padding-bottom: 115px;
+}
+.footer-wrapper{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-trafalgar{
+    width: 386px;
+}
+
+.footer-info{
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    color: white;
+    margin-top: 17px;
+}
+
+.footer-info2{
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    color: white;
+    margin-top: 31px;
+
+}
+
+.footer-list{
+    display: flex;
+    padding-left: 0;
+    margin: 0;
+    gap: 160px;
+}
+
+.company{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.company-item{
+    font-family: Mulish;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+    margin-bottom: 17px;
+}
