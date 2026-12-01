@@ -86,7 +86,7 @@ letter-spacing: 0%;
 
 }
 
-.hero-conten{
+.hero-content{
     width: 440px;
 }
 
@@ -203,7 +203,7 @@ letter-spacing: 0%;
     width: 380px;
     height: 380px;
     border-radius: 25px;
-    background-color: #dfd4d4;
+    background-color: #e3e2e2;
     padding-left: 38px;
     margin: 0 10px 20px 0;
 }
@@ -409,9 +409,6 @@ text-align: center;
     left: 326.8px;
     opacity: 1;
     margin-left: 118px;
-}
-.ed-text{
-    
 }
 
 .ad-information{
